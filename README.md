@@ -106,6 +106,7 @@
 - [Lospec Pixel Editor](https://lospec.com/pixel-editor/) - Free pixel art program that you can use right here in your web browser.
 - [Aseprite](https://www.aseprite.org/) - Animated sprite editor and pixel art tool
 - [PiskelApp](https://www.piskelapp.com/) - Free online editor for animated sprites & pixel art
+- [GameShipKit Pixel Art Editor](https://gameshipkit.com/tools/pixel-art-editor/) - (Free) Browser pixel editor with palettes and a practice mode, no signup.
 
 ### Vector Editor
  - [Inkscape](https://inkscape.org/) - Free and open source vector graphics editor.
@@ -123,6 +124,7 @@
 - [Removebg](https://www.remove.bg/) - Free Online Site Which Remove backgrounds 100% automatically in 5 seconds with zero clicks.
 - [Easy Releasy](https://jannikboysen.itch.io/easy-releasy) - A downloadable template pack to create itch.io pages.
 - [BitFontMaker2](https://www.pentacom.jp/pentacom/bitfontmaker2/) - Free online pixel font editor with gallery of fonts from other users.
+- [GameShipKit Autotile Generator](https://gameshipkit.com/tools/autotile-generator/) - (Free) Builds autotile and dual-grid tilesets in the browser.
 
 ## Management
 
@@ -154,3 +156,4 @@
 - [Screen2Gif](https://www.screentogif.com/) - Screen, webcam and sketchboard recorder with an integrated editor that exports to gif.
 - [Chronolapse](https://www.chronolapse.com/) - Easily create your own timelapse videos.
 - [All image editors](#image-editor) - Improve your marketing material by modifying it with image editors
+- [Indie Game Marketing Calendar](https://gameshipkit.com/tools/indie-marketing-calendar/) - (Free) Counts back from your release date with Steam Next Fest and sale deadlines, exports .ics.
