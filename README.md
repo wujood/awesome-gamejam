@@ -67,6 +67,8 @@
 - [Tiled](https://www.mapeditor.org/) - Free, easy to use and flexible level editor.
 - [LDtk](https://ldtk.io/) - A fast, free, open source 2D level editor from the director of Dead Cells.
 
+- [ControllerTest](https://controllertest.com/tools/) - Free browser controller diagnostics for testing buttons, sticks, triggers, drift and deadzones during development; no download/sign-up, readings stay local. Disclosure: I run ControllerTest.com.
+
 ## Audio
 
 ### DAW
