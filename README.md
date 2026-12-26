@@ -81,6 +81,7 @@
 - [cgMusic](http://maciej.codeminion.com/2008/05/cgmusic-computers-create-music/) - Generate music with a certain level of quality.
 - [MuseScore](https://musescore.org/) - Create, play and print beautiful sheet music.
 - [BeepBox](https://www.beepbox.co) - Online tool for sketching and sharing instrumental melodies.
+- [Chroma Pocket](https://haidood.github.io/chroma-release/pocket/) - Free zero-signup browser beatmaker and 8-track WebAudio synthesizer for sketching game tracks and exporting MIDI locally with no uploads, built alongside 5 permanently free Win64 and macOS audio plugins.
 
 ### Sound
 - [bfxr](https://www.bfxr.net/) - Flash + AIR sound effects generator.
