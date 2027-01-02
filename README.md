@@ -47,6 +47,7 @@
 - [Construct 3D](https://www.construct.net/en) - Powerful Javascript based engine with visual coding editor and more!
 - [olcPixelGameEngine](https://github.com/OneLoneCoder/olcPixelGameEngine) - A open source single-file prototyping and game-engine framework created in C++.
 - [gbdk-2020](https://github.com/gbdk-2020/gbdk-2020) - A C compiler, assembler, linker and set of libraries for the Z80 like Nintendo Gameboy.
+- [Space3d](https://space3d.dev/) - Rust 3D engine with a scene editor and WebAssembly builds for playable browser games.
 
 ### Framework
 - [Phaser](https://phaser.io/) - Fast, free and open-source framework for Canvas and WebGL powered browser games.
